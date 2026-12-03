@@ -1,0 +1,8 @@
+{
+  "name": "Горище Крука",
+  "description": "Затишна піксельна гра про виховання крука крізь покоління на теплому горищі, колекцію дрібничок з історіями та спокійну щоденну турботу.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
